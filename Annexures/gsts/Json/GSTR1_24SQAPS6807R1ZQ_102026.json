@@ -1,0 +1,951 @@
+{
+  "gstin": "24SQAPS6807R1ZQ",
+  "fp": "102026",
+  "version": "GST3.1.6",
+  "hash": "hash",
+  "b2b": [
+    {
+      "ctin": "24AAECC4818M1ZJ",
+      "inv": [
+        {
+          "inum": "119",
+          "idt": "01-10-2026",
+          "val": 14160,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 12000.0,
+                "iamt": 0.0,
+                "camt": 1080.0,
+                "samt": 1080.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAACB1534F2ZB",
+      "inv": [
+        {
+          "inum": "120",
+          "idt": "01-10-2026",
+          "val": 26540,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 22492.0,
+                "iamt": 0.0,
+                "camt": 2024.0,
+                "samt": 2024.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "121",
+          "idt": "01-10-2026",
+          "val": 12980,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 11000.0,
+                "iamt": 0.0,
+                "camt": 990.0,
+                "samt": 990.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "122",
+          "idt": "01-10-2026",
+          "val": 12980,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 11000.0,
+                "iamt": 0.0,
+                "camt": 990.0,
+                "samt": 990.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "126",
+          "idt": "06-10-2026",
+          "val": 9676,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 8200.0,
+                "iamt": 0.0,
+                "camt": 738.0,
+                "samt": 738.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "128",
+          "idt": "08-10-2026",
+          "val": 1947.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 1650.0,
+                "iamt": 0.0,
+                "camt": 148.5,
+                "samt": 148.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "129",
+          "idt": "09-10-2026",
+          "val": 3363.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 2850.0,
+                "iamt": 0.0,
+                "camt": 256.5,
+                "samt": 256.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "130",
+          "idt": "09-10-2026",
+          "val": 2950,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 2500.0,
+                "iamt": 0.0,
+                "camt": 225.0,
+                "samt": 225.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "132",
+          "idt": "13-10-2026",
+          "val": 3776,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3200.0,
+                "iamt": 0.0,
+                "camt": 288.0,
+                "samt": 288.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "133",
+          "idt": "13-10-2026",
+          "val": 2360,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 2000.0,
+                "iamt": 0.0,
+                "camt": 180.0,
+                "samt": 180.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "135",
+          "idt": "14-10-2026",
+          "val": 41300,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 35000.0,
+                "iamt": 0.0,
+                "camt": 3150.0,
+                "samt": 3150.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "142",
+          "idt": "16-10-2026",
+          "val": 6195.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 5250.0,
+                "iamt": 0.0,
+                "camt": 472.5,
+                "samt": 472.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "143",
+          "idt": "16-10-2026",
+          "val": 2655.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 2250.0,
+                "iamt": 0.0,
+                "camt": 202.5,
+                "samt": 202.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "147",
+          "idt": "17-10-2026",
+          "val": 12980,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 11000.0,
+                "iamt": 0.0,
+                "camt": 990.0,
+                "samt": 990.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "148",
+          "idt": "17-10-2026",
+          "val": 4956,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 4200.0,
+                "iamt": 0.0,
+                "camt": 378.0,
+                "samt": 378.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "149",
+          "idt": "18-10-2026",
+          "val": 4720,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 4000.0,
+                "iamt": 0.0,
+                "camt": 360.0,
+                "samt": 360.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "153",
+          "idt": "22-10-2026",
+          "val": 2301.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 1950.0,
+                "iamt": 0.0,
+                "camt": 175.5,
+                "samt": 175.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "154",
+          "idt": "23-10-2026",
+          "val": 2714,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 2300.0,
+                "iamt": 0.0,
+                "camt": 207.0,
+                "samt": 207.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "155",
+          "idt": "26-10-2026",
+          "val": 26540,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 22492.0,
+                "iamt": 0.0,
+                "camt": 2024.0,
+                "samt": 2024.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "156",
+          "idt": "26-10-2026",
+          "val": 26540,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 22492.0,
+                "iamt": 0.0,
+                "camt": 2024.0,
+                "samt": 2024.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "157",
+          "idt": "26-10-2026",
+          "val": 26540,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 22492.0,
+                "iamt": 0.0,
+                "camt": 2024.0,
+                "samt": 2024.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "158",
+          "idt": "26-10-2026",
+          "val": 26540,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 22492.0,
+                "iamt": 0.0,
+                "camt": 2024.0,
+                "samt": 2024.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "159",
+          "idt": "27-10-2026",
+          "val": 19470,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 16500.0,
+                "iamt": 0.0,
+                "camt": 1485.0,
+                "samt": 1485.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAALS0678Q1ZE",
+      "inv": [
+        {
+          "inum": "123",
+          "idt": "05-10-2026",
+          "val": 6254,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 5300.0,
+                "iamt": 0.0,
+                "camt": 477.0,
+                "samt": 477.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "124",
+          "idt": "05-10-2026",
+          "val": 13216,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 11200.0,
+                "iamt": 0.0,
+                "camt": 1008.0,
+                "samt": 1008.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "125",
+          "idt": "05-10-2026",
+          "val": 1770,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 1500.0,
+                "iamt": 0.0,
+                "camt": 135.0,
+                "samt": 135.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAPCM8590D1Z4",
+      "inv": [
+        {
+          "inum": "127",
+          "idt": "06-10-2026",
+          "val": 767.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 650.0,
+                "iamt": 0.0,
+                "camt": 58.5,
+                "samt": 58.5,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "26AAACC2498P2Z4",
+      "inv": [
+        {
+          "inum": "131",
+          "idt": "12-10-2026",
+          "val": 12980,
+          "pos": "26",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 11000.0,
+                "iamt": 1980.0,
+                "camt": 0.0,
+                "samt": 0.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAACP0165G1ZV",
+      "inv": [
+        {
+          "inum": "134",
+          "idt": "13-10-2026",
+          "val": 6726,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 5700.0,
+                "iamt": 0.0,
+                "camt": 513.0,
+                "samt": 513.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAACU3561B2ZT",
+      "inv": [
+        {
+          "inum": "136",
+          "idt": "15-10-2026",
+          "val": 26550,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 22500.0,
+                "iamt": 0.0,
+                "camt": 2025.0,
+                "samt": 2025.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAAAT3157E1ZT",
+      "inv": [
+        {
+          "inum": "137",
+          "idt": "15-10-2026",
+          "val": 3599.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3050.0,
+                "iamt": 0.0,
+                "camt": 274.5,
+                "samt": 274.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "138",
+          "idt": "15-10-2026",
+          "val": 3599.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3050.0,
+                "iamt": 0.0,
+                "camt": 274.5,
+                "samt": 274.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "139",
+          "idt": "15-10-2026",
+          "val": 3599.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3050.0,
+                "iamt": 0.0,
+                "camt": 274.5,
+                "samt": 274.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "140",
+          "idt": "15-10-2026",
+          "val": 3599.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3050.0,
+                "iamt": 0.0,
+                "camt": 274.5,
+                "samt": 274.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "141",
+          "idt": "16-10-2026",
+          "val": 6490,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 5500.0,
+                "iamt": 0.0,
+                "camt": 495.0,
+                "samt": 495.0,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "145",
+          "idt": "16-10-2026",
+          "val": 3599.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3050.0,
+                "iamt": 0.0,
+                "camt": 274.5,
+                "samt": 274.5,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAAAP5507G1ZV",
+      "inv": [
+        {
+          "inum": "144",
+          "idt": "16-10-2026",
+          "val": 531.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 450.0,
+                "iamt": 0.0,
+                "camt": 40.5,
+                "samt": 40.5,
+                "csamt": 0
+              }
+            }
+          ]
+        },
+        {
+          "inum": "150",
+          "idt": "22-10-2026",
+          "val": 413.0,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 350.0,
+                "iamt": 0.0,
+                "camt": 31.5,
+                "samt": 31.5,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AFKPP5599J1ZP",
+      "inv": [
+        {
+          "inum": "146",
+          "idt": "17-10-2026",
+          "val": 11210,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 9500.0,
+                "iamt": 0.0,
+                "camt": 855.0,
+                "samt": 855.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ctin": "24AAACU0564G1DW",
+      "inv": [
+        {
+          "inum": "152",
+          "idt": "22-10-2026",
+          "val": 3894,
+          "pos": "24",
+          "rchrg": "N",
+          "inv_typ": "R",
+          "itms": [
+            {
+              "num": 1,
+              "itm_det": {
+                "rt": 18,
+                "txval": 3300.0,
+                "iamt": 0.0,
+                "camt": 297.0,
+                "samt": 297.0,
+                "csamt": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hsn": {
+    "hsn_b2b": [
+      {
+        "hsn_sc": "8472",
+        "num": 1,
+        "desc": "CURRENCY COUNTING MACHINE",
+        "uqc": "NOS",
+        "qty": 54.0,
+        "rt": 18,
+        "txval": 325010.0,
+        "iamt": 1980.0,
+        "camt": 28259.5,
+        "samt": 28259.5,
+        "csamt": 0
+      },
+      {
+        "hsn_sc": "9401",
+        "num": 2,
+        "desc": "SOFA",
+        "uqc": "NOS",
+        "qty": 1.0,
+        "rt": 18,
+        "txval": 16500.0,
+        "iamt": 0.0,
+        "camt": 1485.0,
+        "samt": 1485.0,
+        "csamt": 0
+      }
+    ],
+    "hsn_b2c": []
+  },
+  "doc_issue": {
+    "doc_det": [
+      {
+        "doc_num": 1,
+        "docs": [
+          {
+            "num": 1,
+            "from": "119",
+            "to": "159",
+            "totnum": 41,
+            "cancel": 1,
+            "net_issue": 40
+          }
+        ]
+      }
+    ]
+  }
+}

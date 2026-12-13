@@ -1,0 +1,82 @@
+USE amazon_forensics;
+
+LOAD DATA LOCAL INFILE 'I:/Financial Matters/Fraud - Amazon/amazon-statements/orders_from_20240401_to_20250331_20250807_0801.csv'
+INTO TABLE amazon_business_orders_raw
+CHARACTER SET utf8mb4
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+ESCAPED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 LINES
+(
+    @order_date, @order_id, @account_group, @po_number, @order_quantity,
+    @currency, @order_subtotal, @order_shipping_handling, @order_gift_wrap,
+    @order_promotion, @order_tax, @order_net_total, @order_status,
+    @order_receiving_status, @order_received_quantity, @account_user,
+    @account_user_email, @payment_date, @payment_amount,
+    @payment_instrument_type, @payment_identifier,
+    @amazon_internal_product_category, @asin, @title, @unspsc,
+    @segment, @family, @class, @commodity, @product_condition,
+    @listed_ppu, @purchase_ppu, @item_quantity, @item_subtotal,
+    @item_shipping_handling, @item_gift_wrap, @item_promotion,
+    @item_shipping_tax, @item_net_total, @pricing_savings_program,
+    @pricing_discount_applied, @hsn_code, @receiving_status,
+    @received_quantity, @received_date, @receiver_name, @receiver_email,
+    @gl_code, @department, @cost_center, @project_code, @location,
+    @custom_field, @seller_name
+)
+SET
+    `order_date` = TRIM(LEADING '\uFEFF' FROM @order_date),
+    `order_id` = @order_id,
+    `account_group` = @account_group,
+    `po_number` = @po_number,
+    `order_quantity` = @order_quantity,
+    `currency` = @currency,
+    `order_subtotal` = @order_subtotal,
+    `order_shipping_handling` = @order_shipping_handling,
+    `order_gift_wrap` = @order_gift_wrap,
+    `order_promotion` = @order_promotion,
+    `order_tax` = @order_tax,
+    `order_net_total` = @order_net_total,
+    `order_status` = @order_status,
+    `order_receiving_status` = @order_receiving_status,
+    `order_received_quantity` = @order_received_quantity,
+    `account_user` = @account_user,
+    `account_user_email` = @account_user_email,
+    `payment_date` = @payment_date,
+    `payment_amount` = @payment_amount,
+    `payment_instrument_type` = @payment_instrument_type,
+    `payment_identifier` = @payment_identifier,
+    `amazon_internal_product_category` = @amazon_internal_product_category,
+    `asin` = @asin,
+    `title` = @title,
+    `unspsc` = @unspsc,
+    `segment` = @segment,
+    `family` = @family,
+    `class` = @class,
+    `commodity` = @commodity,
+    `product_condition` = @product_condition,
+    `listed_ppu` = @listed_ppu,
+    `purchase_ppu` = @purchase_ppu,
+    `item_quantity` = @item_quantity,
+    `item_subtotal` = @item_subtotal,
+    `item_shipping_handling` = @item_shipping_handling,
+    `item_gift_wrap` = @item_gift_wrap,
+    `item_promotion` = @item_promotion,
+    `item_shipping_tax` = @item_shipping_tax,
+    `item_net_total` = @item_net_total,
+    `pricing_savings_program` = @pricing_savings_program,
+    `pricing_discount_applied` = @pricing_discount_applied,
+    `hsn_code` = @hsn_code,
+    `receiving_status` = @receiving_status,
+    `received_quantity` = @received_quantity,
+    `received_date` = @received_date,
+    `receiver_name` = @receiver_name,
+    `receiver_email` = @receiver_email,
+    `gl_code` = @gl_code,
+    `department` = @department,
+    `cost_center` = @cost_center,
+    `project_code` = @project_code,
+    `location` = @location,
+    `custom_field` = @custom_field,
+    `seller_name` = TRIM(TRAILING '\r' FROM @seller_name);

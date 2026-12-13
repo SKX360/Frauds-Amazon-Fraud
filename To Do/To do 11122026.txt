@@ -1,0 +1,12 @@
+To do 11122026
+a. Loans statement - receipt and payments - CIBIL - Principal amount received and EMIs Paid
+b. Amazon - 
+	installment/EMI Purchase
+	group by amazon internal category [books/cameras etc], group by asin separately for duplicate orders
+	Statement of Assets - based on purchases [Personal assets] and Liabilities [CIBIL]
+	Income and Expenditure Account?
+c. Verification - role of parties associated in the Nexus and applicable legal provisions [what each party did to facilitate the fraud]
+d. Cover NBFCs too as a separate category
+e - get the names of the banks from cibil for cc
+
+Annexures\Specific Details & Anomalies Across.txt

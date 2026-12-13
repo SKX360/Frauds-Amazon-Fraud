@@ -1,0 +1,1 @@
+SELECT sum(order_net_total) as order_total, sum(payment_amount) as total_payment FROM amazon_forensics.v_po_anomaly_01_masked_non_visa_identifiers;

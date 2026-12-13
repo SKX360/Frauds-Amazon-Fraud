@@ -1,0 +1,90 @@
+Application_for_Registration_of_FIR_Integrated.docx
+
+AI Analysis
+AI Analysis\Amazon_and_CIBIL_Card_Tables.xlsx
+AI Analysis\Amazon_ASINs_Across_Separate_Orders_4Years.xlsx
+AI Analysis\Cards in CIBIL.docx
+AI Analysis\CIBIL_Credit_Cards_KYC_Schedule-v3.docx
+AI Analysis\CIBIL_Loans_and_Credit_Cards_From_Beginning_2003_2026_v2.xlsx
+AI Analysis\Credit Cards in Amazon Order CSV.docx
+AI Analysis\MySQL_Amazon_Category_OrderNet_Payment_4Years-v2- Modified.xlsx
+AI Analysis\MySQL_Amazon_Category_OrderNet_Payment_4Years-v2.xlsx
+AI Analysis\MySQL_Amazon_GroupBy_Category_ASIN_Title_4Years.xlsx
+AIS-TIS\AIS-TIS Statements - Summary.docx
+AIS-TIS\AIS_TIS_Reporting_Contrast_Note_32_Lakh.docx
+AIS-TIS\Statement_Card_Identifiers_2021_2025.docx
+
+AIS-TIS Evidence of missing figure of 32 lakh rupees in 2023-24 
+Annexures\ais-tis\png\2020-21.png
+Annexures\ais-tis\png\2021-22.png
+Annexures\ais-tis\png\2022-23.png
+Annexures\ais-tis\png\2023-24.png
+Annexures\ais-tis\png\2024-25.png
+Annexures\ais-tis\png\2025-26.png
+Annexures\ais-tis\png\AIS-TIS.docx
+
+
+CIBIL
+CIBIL\CIBIL Report - 07122026.pdf
+CIBIL\CIBIL Score - 14082025.pdf
+CIBIL\CIBIL Score - 18032026.pdf
+CIBIL\index.aux
+
+Complaint
+Complaint\Dispute Stance.docx
+Complaint\General_Note_Export_Bugs_And_Calculation_Ambiguity.docx
+Complaint\Nexus, Anomalies and Offences.docx
+Complaint\Occurrence Reporting and Financial Loss.docx
+Complaint\Quantification of Financial and Other Loss.docx
+
+Entities Accountable
+Entities Accountable\Note_01_Amazon_Marketplace_India_Criminal_Fraud.docx
+Entities Accountable\Note_02_Payment_Gateways_Amazon_Fraud.docx
+Entities Accountable\Note_03_Criminal_Fraud_by_Banks.docx
+Entities Accountable\Note_04_Four_Tier_Auditor_Accountability.docx
+Entities Accountable\Note_05_Software_Vendor_Liability.docx
+Entities Accountable\Note_06_AIS_TIS_32_Lakh_CC_Anomaly_FY_2023_24.docx
+
+Financial Statements
+Financial Statements\Receipt and Payment Statement.docx
+
+Notices
+Notices\HDFC_Lok_Adalat_Notice_OCR_English_Translation.docx
+Notices\notice_931289_Civil_Suit_Notice_Sagar_Rajen_Kapadia_10122026.pdf
+
+Queries
+Queries\AIS.docx
+Queries\AIS.pdf
+
+Responses
+Responses\Email Note Accompanying the Demand Notice.docx
+Responses\Formal Dispute and Demand for Records Since Inception.docx
+Responses\Formal Dispute and Demand for Records Since Inception.pdf
+
+RLK-RRK
+RLK-RRK\SBI_Savings_Chq_Payments_OCR.pdf
+RLK-RRK\SBI_Savings_Chq_Payments_OCR.xlsx
+
+Scans
+Scans\HDFC - Lok Adalat.jpg
+Scans\HDFC -Bataviya Associates.jpg
+Screenshots\Amazon Category wise Purchase.png
+
+Tabular Analysis
+Tabular Analysis\Annual Split.docx
+Tabular Analysis\Formal Summary Table.docx
+Tabular Analysis\Full Comparison Across All Four Statements.docx
+Tabular Analysis\Income Tax Information.docx
+Tabular Analysis\Payment Method Breakdown across Payment Type.docx
+Tabular Analysis\Statement-Wise Debits.docx
+Tabular Analysis\Years x Payment Methods Matrix.docx
+
+
+The Fraud Mechanism
+The Fraud Mechanism\Observable Statement Anomalies, Fraud Vectors, and Audit-Bypass Mechanism.docx
+The Fraud Mechanism\Five-Party Nexus Attribution Matrix Across All 24 Amazon Business Statement Anomalies.docx
+The Fraud Mechanism\Big_Picture_Forensic_Architecture_FY21_25-v4.docx
+The Fraud Mechanism\Final_Complaint_Application_Amazon_Fraud-v7.docx
+The Fraud Mechanism\How do Payment Methods Work.docx
+
+
