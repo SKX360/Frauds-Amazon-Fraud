@@ -1,6 +1,390 @@
 Application_for_Registration_of_FIR_Integrated.docx
-
-AI Analysis
+generate-index-file.bat
+index-amazon-statements.txt
+index-income-tax-and-gst.txt
+index-misc.txt
+index-sql.txt
+index.bat
+index.txt
+List of Annexures - Based on Amazon Statements.docx
+List of Annexures - External Evidence.docx
+missing gstr.txt
+.git\COMMIT_EDITMSG
+.git\config
+.git\description
+.git\HEAD
+.git\index
+.git\hooks\applypatch-msg.sample
+.git\hooks\commit-msg.sample
+.git\hooks\fsmonitor-watchman.sample
+.git\hooks\post-update.sample
+.git\hooks\pre-applypatch.sample
+.git\hooks\pre-commit.sample
+.git\hooks\pre-merge-commit.sample
+.git\hooks\pre-push.sample
+.git\hooks\pre-rebase.sample
+.git\hooks\pre-receive.sample
+.git\hooks\prepare-commit-msg.sample
+.git\hooks\push-to-checkout.sample
+.git\hooks\sendemail-validate.sample
+.git\hooks\update.sample
+.git\info\exclude
+.git\logs\HEAD
+.git\logs\refs\heads\main
+.git\logs\refs\remotes\origin\main
+.git\objects\01\25daea5d9b63fd22c69670e0a95d065ffd465f
+.git\objects\03\d07615b32855d84db3c32043a462b0a1505ffd
+.git\objects\04\1cd3ada514a92be0cf6d31710518ce020a8498
+.git\objects\04\3d5223ab34cd7be30a2596844fa207c6bc23d8
+.git\objects\04\abb69dc10da926a8289457011f094d0bb1c4c8
+.git\objects\05\e3d0e8314973e9417759acaf6071f8725212ce
+.git\objects\05\f4a2c85ecc4ffa43dffd5017125c05de1550cc
+.git\objects\06\289c5d8b0c10e6cf71c9095c201e88e9aadad2
+.git\objects\06\6dd34e512111898353d151c5effaa9eaa0fef2
+.git\objects\07\338d7d1c6c7a89b3cfa10803463416be44e401
+.git\objects\0b\c8e5925cc28c172e0178483932394fd8819690
+.git\objects\0c\33f499b6972db92b16f08c068de65316780d19
+.git\objects\0c\48b06e07951e703a4320c43ea043a028ebc1b1
+.git\objects\0d\ec0ba21a5d828c6f6149fabfae266369a43283
+.git\objects\0e\344b7ac47515ba2e63cfe1702773009156eeb3
+.git\objects\0f\42b23b83169c8a09b3b13238c32c22f66d20d2
+.git\objects\0f\bf99c546382690fa5471714bf3851ca5b745ae
+.git\objects\10\12fa5d101e64e57935ec4fc3541118007dd30f
+.git\objects\11\33bde475089eb97830923c4e63d607c44f9aef
+.git\objects\11\e526efabde244e0c01aff4648452203f8e8ada
+.git\objects\11\ef93de698a7604f72fcb9fa56b8da6ccff68c8
+.git\objects\12\373c6181d20703c35316da3f0c2fa7cf126623
+.git\objects\12\a102bcdc0c29c0a5b568492d8193037fbb408c
+.git\objects\13\4dd4fb361811e4dbe040574e5d8f2f604df9f9
+.git\objects\14\25e294645d78f8bfbdab610ab62fcf297da9cc
+.git\objects\15\555bc5c61df9fdd2e5ce3c01b9513b92a56489
+.git\objects\15\8236e76db920a3d85a150916b3ad641e2b2bb6
+.git\objects\15\f1080074cb0657920d3b4bdde806ea7a3d96da
+.git\objects\17\11d35ed4ad9bccaf226b58d7c69977e63dbed8
+.git\objects\18\36e3f5dee5ca373d8232bbe2135cf93bee64c0
+.git\objects\18\558134ea865c8a83985932b4f56e338434f806
+.git\objects\18\5e1b9298fe296d7ac43478eba7a3491dbf32b9
+.git\objects\18\664c5804f11be4ff2f543cc38d535aefc489d2
+.git\objects\19\1a1661f9f17d72b4d67dcbad06e99a20d99cf0
+.git\objects\1b\25eb8e72f181eb3a71d25c9372de74fea98de0
+.git\objects\1b\79a76601fece75596b88226be1be18444d058e
+.git\objects\1b\856473492157aaef9b20fa852eba09857c0961
+.git\objects\1b\9ef98df861b2891e1f7bf4ed7da3b4f2d5e6cb
+.git\objects\1c\77f0062684265c230b7ef07c2f3e6822a11155
+.git\objects\1d\1f3b56fe9b1c2ce708676b90c143d6b661b345
+.git\objects\1e\0b3d3340462c80b74ce91dcf08e358e01c6ae3
+.git\objects\1e\31d66a554d402a378076426743d618c5726ace
+.git\objects\20\e1a4abc46946bb5808f80affcefc275b5c85ca
+.git\objects\21\f2578dc5b6eddc5252e5543ca3241b2b0996a8
+.git\objects\22\4a7d00593463a02fdb8e7c47ec6c7ceec940f7
+.git\objects\22\837fb31794290aed85258be993879ead67141f
+.git\objects\22\be04b7bc6ef286d974eb5a515d7b26f6da8ae3
+.git\objects\23\462fdf3a09dd505f730f71726f6d9d7ee6229a
+.git\objects\23\d03aebb94059c6b52cdc43236f76e70532d702
+.git\objects\24\0e43c24851821fa3b6060f4a10a4218aadb295
+.git\objects\25\ea1d26b90dc28a3c86e0420032caefc257cad3
+.git\objects\26\3f46fc9c751b2bdb657ae58c464d3a1844031b
+.git\objects\26\f9887ae8c583d44a108d424cb34232f4333a1e
+.git\objects\27\83e0b951a69bdbfadefb2de554170a36eaf8ce
+.git\objects\27\9ff070c5e1e0b787c7cf9fe05fe6d220ebf307
+.git\objects\27\ba2a975095137d3ca2c68ab32dfc152c40957f
+.git\objects\28\cc6959fda8623ab31902e18b581bfbc55c6843
+.git\objects\28\d7d7dacca9b8e7b7ecea3d11bf57648c89acf8
+.git\objects\28\fc044e71f924e5421908540721f1ddaa024432
+.git\objects\29\a8f8803cc0c1d2db980eaca352643c14126e29
+.git\objects\2a\e780ff3ad0545d88b0ffa4a7a86c0ea1ee23f8
+.git\objects\2e\e9105575c6f110e1f2c3f30ebde31169a25fc5
+.git\objects\2e\fc853dbdd90072d38fc928106f3fab571f2d82
+.git\objects\2f\535053509aa26b8be0d6232bb3c2ff33769c86
+.git\objects\30\5c73e1d6b6f2fda0906c22990c224a34048a5c
+.git\objects\31\74d4fcd8cc49648741d95030e6d8cb9f395260
+.git\objects\31\b9348aa4b6ab2046784b95c6c424398ca4eaac
+.git\objects\31\edd3c1950cc09a4033ca7b18d137825259622d
+.git\objects\32\1c0f17170025d0e5745c9e2d1d7ba163f48f7d
+.git\objects\32\71a66cc0083e60cdf77d9e429f81161f8b5f38
+.git\objects\32\af69f8b4cae0f7ab4ebc29221a5bd423858de5
+.git\objects\32\d6e02829dbc6a6fb6fd014fcd9d4b64995d3d5
+.git\objects\34\6270f7e544a3111d8d1800416e894101881990
+.git\objects\34\6908ef6988470afc3931af18f418ad9dc421e3
+.git\objects\34\fcda4bff69112828dcfa3b1d4d21fed82413af
+.git\objects\35\a93e3244ab74d602e44690e037d8b9c7105a5e
+.git\objects\36\eec0b658e65b357e7385d1220d293433093a31
+.git\objects\38\a5c4be66879ebff5bcb977e659acaa5bcc9841
+.git\objects\39\121e00b88f67e83ed90bf4f0c0b6f9de278722
+.git\objects\3a\d06837bcc3408234a0ba5d1d34721e914822a1
+.git\objects\3a\db54f61f179f7848f8c36c60dbbb1de0563b1e
+.git\objects\3c\3cf004dc227c3e724393b8ed63e813b25609dc
+.git\objects\3c\64cc5421d0fc3a3e44d22cca01bd8f1ff62063
+.git\objects\3c\67b3d9e50ce0e71e8450d1f882be0eeb9a2c27
+.git\objects\3c\8dad87e24fa0b580ac5cc9d8d303bc0b560fb8
+.git\objects\3c\a4dbf7b5d81d289d7397747e1b794013efb1a3
+.git\objects\3c\eb9914de3ffd00f462469a34a93c3e119c3665
+.git\objects\3c\f56a724dae436fe3c20f0c4ae6b2634783bf01
+.git\objects\3d\08a16b85e415ce0591a8b056c1a83279132ced
+.git\objects\3d\bf538cbe57f8afe6465e8c3034e2c951896b4a
+.git\objects\3e\dfe33d130e1fa12f553ae9fb9adfecec60f28e
+.git\objects\3f\01e2964fc18bdda6500ceec124f26087d6a86f
+.git\objects\3f\4e1e8bacc5d5cdf387757599bef3a9c5a676a9
+.git\objects\3f\b9408aad546f721d1447438e9ba9f07b2d16a4
+.git\objects\40\53cffaacf701884c08ff793390a5409c4ca795
+.git\objects\40\9f810255e088bf01930eba817cb9ef8367e09d
+.git\objects\41\369a5e737ccdcb5f38b1a075462527251ad434
+.git\objects\41\735fcde728ae402bdf1f44060257b7449743b3
+.git\objects\42\080c83a90aa1ef0997204038641265ba3dd770
+.git\objects\42\cadd42babaa4804896555b5c72bba00a3beee7
+.git\objects\43\c185fa3d60c24ada7fcac28e3550d0e8292505
+.git\objects\46\c56d5ec3b1a26bd2a62e171ec9336276d49a4a
+.git\objects\47\569c262a68c1332a7ef28edd116a3eb2e140fa
+.git\objects\47\63adf3c8844db57ce01fb081339010750bd1d0
+.git\objects\48\0e325a3bbb4b6e18f65642a14bd8d7a00ae442
+.git\objects\49\1e4717555d40dbd498c022962cfb977ac37bd8
+.git\objects\49\640579216bca46e309b6df28db8166a8ecd715
+.git\objects\4a\057781f065024b9a336877f37908a1b9858372
+.git\objects\4a\a4f5571e9ca9a231d526d412a600a4bfbaa606
+.git\objects\4b\20f0bb3911b2b12443ed29e87cfadcc203f666
+.git\objects\4c\39688047395becbf84fd190663939892e7a271
+.git\objects\4c\c207aac70edc4f637f59f16100de39c7e772c2
+.git\objects\4c\e6e1d1f02d87ff09e46a271ad62de9264e48aa
+.git\objects\4d\003549f1dc9320935da9f5bfcaeb92d43abd6f
+.git\objects\4d\05f0d300bca2fb3db0b2f56a0fa80cb69020eb
+.git\objects\4e\f8b5c45b783159dc760bd5cc012357bb54a898
+.git\objects\4f\7b36d579c4efa30143b08f3609f4dcd6974602
+.git\objects\51\2fc5c5c7d1007fb32c700796a71bf97d52d60d
+.git\objects\52\c28cffb8bb9e573bf3e2137c0957a7fa00ef9b
+.git\objects\54\1481033ad2baddca0ecbb9e35b24d7c64db378
+.git\objects\54\6b06b92ad684911a054d5f4c545141e80a641c
+.git\objects\54\8f14e2773b08cf67e3ee2b6ec65bff8f08e96e
+.git\objects\54\e668d27fa989bb8e821218da209386266ff20c
+.git\objects\55\c2e939e0fbfb7edf673b54bf14a788df4fea21
+.git\objects\56\0b1f6f33ee4f22e8f8fee2f4f0618ae99170fe
+.git\objects\56\bd982c1fd7c4b70dfc202b70e3264bd5688a28
+.git\objects\57\b138022f890ca2fd080d2f694e3df4b0efd9b1
+.git\objects\58\9f9175b3dd336d9a2abdde4e40fc495e79a955
+.git\objects\58\a10a35020127e0b6a7254dcbfacfe68b504fe0
+.git\objects\58\a31cad4af05f351fd2665e7eadcdf72bcd6146
+.git\objects\58\c5fd273c283fe8c17f21aeb2cfdcb2d0d29ae6
+.git\objects\5a\2a6d95a67cbb116ea5940365c3b6acf52e3f00
+.git\objects\5a\c6c337d236bd8b9c77f78fc57fa8e814053bdc
+.git\objects\5a\c98c356c53733a1fdfe122668201bcdcc97375
+.git\objects\5a\fa5f7a65793d7e50ec3d4eb6979ad9f7188ca5
+.git\objects\5b\14ce52fac0883fa03b20c80919fea9c1b0c2d4
+.git\objects\5b\c5104f17dd4fbb571a68b8880769498a8ad861
+.git\objects\5c\2d94d989304dea73ab5ace09ef00e8f6ac05c7
+.git\objects\5c\4b7e262cbd3c4a5c687432239a2bb6d931315d
+.git\objects\5e\2f3eb4d6ba9ddf7dcc768078be541c2d82f309
+.git\objects\60\9e377033a3cdb955c0af9a7a5f71044468ca6c
+.git\objects\61\8fe3e2f02a7575d52d393fb8747c77e73e3092
+.git\objects\62\9d0754a810ffb50170397053954a05f8bd0c70
+.git\objects\62\a3b6958d9e50da171e39def7491d56afd77edd
+.git\objects\62\e725bb069284d8c4eb7a168d2fbbbf9d17e004
+.git\objects\64\388a32101d036ba6407c38869a407330ee25ce
+.git\objects\64\518385c49d9c11a7e7c4f9aba1b3cb86129d8c
+.git\objects\64\5910a2dd6defbd85b3ab644d363508d5ebd893
+.git\objects\64\6d599522f5f58339f083c8ed0d379e8b8fa93f
+.git\objects\64\e1bc4d5e465d7f4d464d04eb68bf8696711a97
+.git\objects\64\f9e20b4d232381ad6b4232dc0cfbd263ed1fab
+.git\objects\65\1d15a890fc5253e48cc5286d564ec0202f1622
+.git\objects\65\a987aedea17d8bc97c4541b244b169967c7298
+.git\objects\67\8f6f1afb1903a24c0785a8860c7a960556b485
+.git\objects\67\d1c172a683674d9df31b23183b9416e4280cc5
+.git\objects\6c\55763ca73bd63a9013ca4b04a5059cde4a7b07
+.git\objects\6c\b85f1485832a744e023d2626892c371a7ec24a
+.git\objects\6d\07d980df98be35e5e85961d8b945c139b286a6
+.git\objects\6d\aa0c07f5e2706837e7d1e291cdb861235d00f8
+.git\objects\6d\e3cdca48f6a30643631c7fb92645ce02ebfe00
+.git\objects\6e\533d23803dcdbccea5c563f9fb86204eec4025
+.git\objects\6e\93929978ffd0e89ff48f337c9b418a090445f5
+.git\objects\6e\a7fa9a4745f4ef018332a742d21d8aa3b18b43
+.git\objects\6e\fe15114207249c01b946dcb4a5e9c58cab395f
+.git\objects\6f\53dee174665b8815da8248483ba0fac149bf12
+.git\objects\70\22f28a6b3ae1f54e0e977af35b3e59b26d744b
+.git\objects\71\ce14b48352397efdbeeb3f26af40f37e9454d3
+.git\objects\73\064f2f9916a427ef7790e8a7a705eb6276e51f
+.git\objects\74\8ec157ca8253564b902c97ae0d644a480f2819
+.git\objects\74\cdae0706233af29e63ba7ae86b25cd89b2bd85
+.git\objects\75\7e0d4fe67e64d9f7f6ee921239f291dd729382
+.git\objects\75\7f61afc89384c135cc28d9f9acfb37e6250f39
+.git\objects\75\ca3f1de7f69dcaa1bb645055bffc679ec2417c
+.git\objects\76\a7f4521b17a9f2e74aa882f4cdbaf9d39246c6
+.git\objects\76\c2dc7f6d1f00e001e2049f9c6c57b4e8107f03
+.git\objects\77\e2e631cf80e2c7b83ed522c122d690613517e5
+.git\objects\78\93b0e42e4442dbaf31faf73ca89e5556afae10
+.git\objects\78\e8dbf197b9d7412fbf86e3e20f93d526b352c1
+.git\objects\79\6a522457741b3719e4f5ae7b08e92b7a7f65b3
+.git\objects\7a\836cd184c49edb3ba91f7f33ee3f7052bbf597
+.git\objects\7a\ee61e5e99d84069215f7686c11ef53a6a0798e
+.git\objects\7b\63d028b81d1521e96c41df26507c2459e8f586
+.git\objects\7b\9a438704eaf0526c3899320da6de59001487fe
+.git\objects\7c\99f15e9e435cdcaf839c700f441235441514c2
+.git\objects\7f\60d12a522a1f34401fac548c85c259513d4920
+.git\objects\80\830338d0826484d708d9b660b63e803da11916
+.git\objects\80\ce12af61c9e504d1f093900111844a4af0ff13
+.git\objects\82\1d6fa09760057ea5e4fcc80a1e3b9cee1b50c6
+.git\objects\89\787aa0eaef69e8074f63492161f66a676e2380
+.git\objects\89\ac9b7ef57d0e765e125b5b21f4e1020a4092b2
+.git\objects\89\c090168a3f58054927f299217ef36cd0c25a21
+.git\objects\89\e48d3a9ed0dc3cafa57c209b14f684f9e21163
+.git\objects\8a\fa81f9bcc00c91b84e98d01695c0614d6c02b7
+.git\objects\8b\1d0e9cba9e5ea090aa4af23fac2d2376296b8a
+.git\objects\8b\96c4a9d6ba0a65fb0894887e3875d47ba0dda5
+.git\objects\8c\1cc99cb5b353ceb5b67a7d64b636ca5f7d2864
+.git\objects\8d\6fba4968410614ff544c53b50723522b6d6b62
+.git\objects\8d\ab936d99981820905790205ad57c87a05bbce6
+.git\objects\8e\75ade7020da5da8f47b7475d22c75d9e149391
+.git\objects\8e\8abf3e42519cb57982806dd978892624b5e19c
+.git\objects\8f\d9c79ad52218594b8772b3b385bf8f4f120b83
+.git\objects\90\5f90c34540f5598aed120c04a4efb5fcd6167f
+.git\objects\92\3efab969a40bf2be62a918129bf0a5232a9bf1
+.git\objects\92\74ddebd33a6bff8ad675c19d90072d61506042
+.git\objects\93\1d72ba0a47fce580cbe93f6456eb70032a95b1
+.git\objects\93\8c30fc581f4d9b49d54e3ddaf57a5fa9656487
+.git\objects\96\20b688f85eca849af71ce8bf34edc4d2660951
+.git\objects\96\367d16b4b2b0211b4e024a08726a80c2f37f28
+.git\objects\96\72083f74f42596d0f4377b35ab314fd24d79ef
+.git\objects\96\ac9324ca1889754b63cecac77311ec8ec74114
+.git\objects\97\c3a498e570246db197ead79d04f903ee88d959
+.git\objects\98\00322428c888ca1059c872fd6a5a888989e76d
+.git\objects\98\01e6f4e4b9dd15ca4c2e61b5e63b4030a919b4
+.git\objects\98\473701cef0b5423783952b7d51846c5676c56b
+.git\objects\98\8f39365c09d7d1b9b67e3b92308b956523a5b3
+.git\objects\99\7b6ef809e2dfe0a2fbf313803f55f6f4666d87
+.git\objects\9a\47b9dc6f13071d9e6757b9e7622256db43287f
+.git\objects\9a\b59fda9f9f5883ad18bd2526f8a5dbb23df746
+.git\objects\9c\893711050e3865b47740c15fbfa45ab9fe32af
+.git\objects\9c\db8b26e721d8093ac414f2f2b2aa5f120b0a87
+.git\objects\9c\e73bc049361d9545cd71b8ee63c8298fcdd4a8
+.git\objects\9d\d2a9c4f653f57f50fafe5f14016bd05568a655
+.git\objects\9e\837f3c54259a77d03dff7c572ea32a33cfd53f
+.git\objects\9f\1e21d1805119f9419b2c0c141d6ebc20543703
+.git\objects\a0\88d950e8b2151f842542787bae4c61a77a092a
+.git\objects\a0\d6801f9030378aac144ae50a35b74448bc5f6a
+.git\objects\a0\d7b6924b69ad6c68ab11f43504deea4f7b10a0
+.git\objects\a1\0401c7e9e22a3698398de3b313cc2e1a3fcc17
+.git\objects\a1\08cc306e0d63f172eedcb7bb3af8bda782cf53
+.git\objects\a3\329741faa50b9128059ceaf8d3b3e3b7f4684e
+.git\objects\a5\15fd8e076b67fe891251a29a7c266af76aecb2
+.git\objects\a5\37e13e44ddbbd32d4517e5cae065c2a77ad3c0
+.git\objects\a9\222993a114f3812f3645eb82b5f0b446668931
+.git\objects\a9\99880a6ec3b345fc2eb4e2dde6ed94ac0c874b
+.git\objects\a9\b700d59d61c13d211d4401024424294d842e42
+.git\objects\a9\babdf8a2cffcc758963c419bb0aa873927bf0b
+.git\objects\aa\77b468bbcc58a6c1c7486bb96685433df63c22
+.git\objects\aa\7a960f2942dd37e2332caebb5842ceba975f6f
+.git\objects\aa\e0a741752fbbf270d6f17723453db6da97d891
+.git\objects\ad\7a371590483c0ab68edb589d468a8f7b939125
+.git\objects\ad\833ba69372287c5e56a222fefee3d40c606838
+.git\objects\ad\f41cb178fe226fc9404d2fbb0092f565fd0bbd
+.git\objects\ae\62f7ba0bada1af8e4d8dc551dd06f03b148070
+.git\objects\ae\6dcaaae93df3cb04e8d7ec04d9d7f22381d5ee
+.git\objects\ae\79131921dbbec8724af6f3767f39ac85f58988
+.git\objects\ae\9ab9574db4ed9f30a058f6470489ffeb47e9c2
+.git\objects\af\309ab46847b1f594df3592c66b3b7f2c7f4a25
+.git\objects\b0\68fb6d9218e237cefdaf633b0ea476f1384b3d
+.git\objects\b0\f31bd30bcdcbace2fbe1a5ff8dec21e387f016
+.git\objects\b1\12c3cabbe5bbcba0e844819c70703f58d2f990
+.git\objects\b1\9b4dfa42c2ce86914e7a8b4a774467499216b5
+.git\objects\b1\9d64e750c672a900b001136430cf77e1efdaaa
+.git\objects\b2\1ef77e202a921aa2d66048c4c89fe66166a28c
+.git\objects\b2\926ce7983b5e9f9c59b97da129dd340280f3e8
+.git\objects\b2\b906132e14f831c7a2381608bbf8ff5ae17b24
+.git\objects\b3\6c6082ddcd3146bae5e7651f91260fc9c77275
+.git\objects\b3\bafa43addc388cc783982279175d19064bc98f
+.git\objects\b4\839a593452a5843717bd7d28d16e5aecadd638
+.git\objects\b4\e356255d17aa4fe31d50037eb07ac98a8c4f9f
+.git\objects\b5\41e343bb4b5da88aeb987c7ca8e31d1c418537
+.git\objects\b5\dfe38884442022cf54dbcc1343acec01d38b1c
+.git\objects\b6\ae42366efd4e322e402a1338ab56d4f16b83fd
+.git\objects\b6\dbc862e23b76fabff00f607b58c69cd1bbf732
+.git\objects\b7\48b9d1bb91e131ae285db2c29d1e674dc5d621
+.git\objects\b7\841472929503d8a9fa35951459591d503dd807
+.git\objects\b7\9ffa45f2750f23aea0007fcb2e8fb4953657ce
+.git\objects\b8\2b479c5fec799fcc4c5c3f4734d048e932e3d2
+.git\objects\b8\ff339a5102fd4206a76d8278f999dfaca8d064
+.git\objects\b9\7b7a5fec9acf3fe4e38e48065163707741ef7e
+.git\objects\ba\9c348cbdb222f9ec47edcb474c2982179648c9
+.git\objects\ba\f8c57822997e96bf99706c2e55c81f7a32eb11
+.git\objects\bb\b566f877611f255fcbcb2ea2144cdf9abd01b6
+.git\objects\bc\1e22f955b540eb0c1d4ba0864ef2f4ce6fccbe
+.git\objects\bc\40e209df9e45e7769b0aee8c67a884eee27ec9
+.git\objects\bd\886dd4c6ff8c5bade4d9277f7e4476401278bb
+.git\objects\bf\5f78b663f66bd71a5bc346e0a218c1f624a80b
+.git\objects\c0\00fbc1aff15d0410048fd313d4e42683fa6dc2
+.git\objects\c1\5dc6f1d744d06189c520ccdeafcef2448a170e
+.git\objects\c1\a16150b6ea2ba8987f2a699be2aac019f5b350
+.git\objects\c2\0e89c8436b91b180ac5a99fdc89e0078091f21
+.git\objects\c5\4c269e0c9888fe475d3df8a1a0447b8f03ed25
+.git\objects\c5\ead795f010fdb732cd0ef4befdde9ed0ec0b6e
+.git\objects\c7\905af418a15b4109a653ac55f8d0db85593281
+.git\objects\c7\9bfd5b308f5fabd457942ac6b337e2be7714d4
+.git\objects\c8\2509d0f32e8249aa8acad96f5e3d711e1acb11
+.git\objects\c8\b6726775d35f716d62c8bdef55f7182f71d2af
+.git\objects\c9\4cd22f73aaf7cc83f6bdbc654b9736988ba4e6
+.git\objects\c9\55b209754862574bea32ccfc4801136b865549
+.git\objects\c9\c068ec0d6376bb78f7efad6bb18b700f9009f9
+.git\objects\c9\f6d499b82be13359e9c624008dce4b62e1f2be
+.git\objects\ca\818989c153bad8dbd953aae4fb88e1286cfda5
+.git\objects\ca\8dedde599ac456614b8ed27a283227d0cc7a71
+.git\objects\cb\b9547a3e9e249a46f1bfbf08ca973a90086bdb
+.git\objects\cc\3541db68e2cc200388b0d8e52a12f9966085ed
+.git\objects\cc\b13762379ce03599870d6fbc70a1f6f7e04760
+.git\objects\cd\dc1d1da7e8872977143717b5f9adb8e20ec1f5
+.git\objects\cf\244ba3432789061ba1cb590ea77b28a316b69e
+.git\objects\d0\39d555aba8ae49e0c63a10580bbc3dea342920
+.git\objects\d0\5238cda99c0d4ed5af1e70b8942aa0e83828d0
+.git\objects\d1\81cff96a473e18d3fdd7570ee09a9921f73f05
+.git\objects\d2\8ca1c5ca094070f0a3ca339c6c5dbc9e455274
+.git\objects\d3\c5d71c8f9ecd48aa7e7b9288c511bbc07dc0b6
+.git\objects\d6\1cfd00f7973a0e38442d88b7b58b10adefbc2f
+.git\objects\d6\620527097abfbe26f12cd6f145d06c160ef60d
+.git\objects\d8\a4aecd457943d5b563ea176d88d13fd0d77b03
+.git\objects\d9\dd7d57b56465856edc701d8b8efef7f4699ac2
+.git\objects\d9\e0e005e7a14424a4a69092a2fba601170cfff6
+.git\objects\da\e8272fd9795b6cfcb287afdc531d1408c181b0
+.git\objects\db\4589de47ae74ab1df51dea19666389586b2308
+.git\objects\db\bd31ca3b9d83d3034e2db35738cb3adf0f367f
+.git\objects\dc\7d9db15636a9dcd6d59f2567bacf61e26adecf
+.git\objects\dd\9e256094784fdce4a557e3e27fb9f70d82d072
+.git\objects\de\22007b5ef537e63dbe76078fecff485976b62a
+.git\objects\de\224ef9feb7fe89beb293c8ce4ba8950bfb22cd
+.git\objects\de\31242f21b1f0c1c23ed515d28c9e14d03f564d
+.git\objects\df\7071ce5ce58514d00d9e6c658eb6d514deec16
+.git\objects\e1\2781aecfe26f82f9448ce37ab9c25847d8608e
+.git\objects\e5\740ba79ef63269581d27f8c10491b7cf08f90b
+.git\objects\e5\7a3bda7f89771bf9cecb08cc51e1ef84540438
+.git\objects\e6\0781d4698573a2f31ff0f5a0ca0741d3a5dd09
+.git\objects\e6\6c89b6586c46c331d7550697ef5eb5ca61b1cc
+.git\objects\e7\502b26f37e03b0faca57faac16d3cdd7d5e241
+.git\objects\e8\3e8b4732c705323fdcf6ecb2e2a978a4a8aa04
+.git\objects\eb\8234feb280e71a7c2766e4f1a32c6a891b9e64
+.git\objects\eb\eb110227c885c2dec8ee9b21bd3b0d22aeb510
+.git\objects\ec\8f75846614f28c7ea1ef71b6307e644c86162e
+.git\objects\ec\9e298b53679b0fde713969b830885d47a6c23f
+.git\objects\ed\2f76d010441f94cf6872fbf23bd102324bdbe0
+.git\objects\ed\8cf897cf65324a411b1bac83ae0d2a588ddf3d
+.git\objects\ed\aa1b9be5d9eb35533660f229de31fd4617238c
+.git\objects\ed\eabac3cceb921b98c6e08a6d544ce8bdcb76c5
+.git\objects\ee\8d95d75d0b2340812e657164459be9d5fda34f
+.git\objects\ee\e90f633581f8b0048e30da2487d77280bb8513
+.git\objects\ef\d03ec9224942ee705eae03fb5a0e711a72db40
+.git\objects\f0\659e47672305110a1f99ecfdcf3f8d4d87644a
+.git\objects\f1\61acc7711dd8d5469b57261afbfb9e743bd8f1
+.git\objects\f2\3087178c613501391839d0f4d6df059aac0e0b
+.git\objects\f3\06e79a4363a9b4502eb50dd2565d67f4f5635e
+.git\objects\f3\2fff2348a2fd54a6b870d03a3f73753c49b914
+.git\objects\f3\4d50cdc640a73a2cc08048e6f77df7b6e1748f
+.git\objects\f4\03e02eaa323ecb8af9ca1a1814d632d8d05d49
+.git\objects\f4\b59fd8a269a393e161da0673d7b04ec48521bc
+.git\objects\f5\2d38074bad3390eeed35d02c846d236ace6af4
+.git\objects\f6\032db56b861fa6d6ea917e544daa849add1ff9
+.git\objects\f6\305c5fe5362f40b1f691654b38ab219291dabe
+.git\objects\fa\3b82a2668f31827bad96e85bfa6885d0cfa943
+.git\objects\fa\e0a34192313b5db9e6dce2ae591c2619a32208
+.git\objects\fb\5d0b71c1daf82a9d2fe56f7a5eeb0550ad8e40
+.git\objects\fd\1e80dbd2e098b1db52359695d77bacbf5bc933
+.git\objects\fe\90f3a8d67ededb7eb89f8ae78eafd31ca41902
+.git\objects\fe\de901d414e0233b2274789ba6c1385767297fa
+.git\refs\heads\main
+.git\refs\remotes\origin\main
 AI Analysis\Amazon_and_CIBIL_Card_Tables.xlsx
 AI Analysis\Amazon_ASINs_Across_Separate_Orders_4Years.xlsx
 AI Analysis\Cards in CIBIL.docx
@@ -13,8 +397,31 @@ AI Analysis\MySQL_Amazon_GroupBy_Category_ASIN_Title_4Years.xlsx
 AIS-TIS\AIS-TIS Statements - Summary.docx
 AIS-TIS\AIS_TIS_Reporting_Contrast_Note_32_Lakh.docx
 AIS-TIS\Statement_Card_Identifiers_2021_2025.docx
-
-AIS-TIS Evidence of missing figure of 32 lakh rupees in 2023-24 
+Amazon Statements\orders_from_20210401_to_20220331_20250807_0804.csv
+Amazon Statements\orders_from_20220401_to_20230331_20250807_0803.csv
+Amazon Statements\orders_from_20230401_to_20240331_20250807_0802.csv
+Amazon Statements\orders_from_20240401_to_20250331_20250807_0801.csv
+Annexures\Specific Details & Anomalies Across.txt
+Annexures\26AS\Sagar Kapadia - 26AS - 2013-14.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2014-15.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2015-16.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2016-17.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2017-18.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2018-19.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2019-20.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2020-21.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2021-22.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2022-23.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2023-24.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2024-25.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2025-26.pdf
+Annexures\26AS\Sagar Kapadia - 26AS - 2026-27.pdf
+Annexures\ais-tis\ais\XXXPK9125X_2020-21_AIS.pdf
+Annexures\ais-tis\ais\XXXPK9125X_2021-22_AIS.pdf
+Annexures\ais-tis\ais\XXXPK9125X_2022-23_AIS.pdf
+Annexures\ais-tis\ais\XXXPK9125X_2023-24_AIS.pdf
+Annexures\ais-tis\ais\XXXPK9125X_2024-25_AIS.pdf
+Annexures\ais-tis\ais\XXXPK9125X_2025-26_AIS.pdf
 Annexures\ais-tis\png\2020-21.png
 Annexures\ais-tis\png\2021-22.png
 Annexures\ais-tis\png\2022-23.png
@@ -22,55 +429,234 @@ Annexures\ais-tis\png\2023-24.png
 Annexures\ais-tis\png\2024-25.png
 Annexures\ais-tis\png\2025-26.png
 Annexures\ais-tis\png\AIS-TIS.docx
-
-
-CIBIL
+Annexures\ais-tis\png\index.html
+Annexures\ais-tis\tis\XXXPK9125X_2020-21_TIS.pdf
+Annexures\ais-tis\tis\XXXPK9125X_2021-22_TIS.pdf
+Annexures\ais-tis\tis\XXXPK9125X_2022-23_TIS.pdf
+Annexures\ais-tis\tis\XXXPK9125X_2023-24_TIS.pdf
+Annexures\ais-tis\tis\XXXPK9125X_2024-25_TIS.pdf
+Annexures\ais-tis\tis\XXXPK9125X_2025-26_TIS.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2013-14.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2014-15.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2015-16.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2016-17.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2017-18.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2018-19.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2019-20.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2020-21.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2021-22.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2022-23.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2023-24.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2024-25.pdf
+Annexures\computation\Sagar Kapadia - Computation - 2025-26.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_012024.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_022024.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_032024.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_052023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_062023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_072023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_082023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_092023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_102023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_112023.pdf
+Annexures\gsts\Fy 23 24\GSTR1_24ARFPK9125N2ZF_122023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_012024.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_022024.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_032024.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_052023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_062023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_072023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_082023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_092023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_102023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_112023.pdf
+Annexures\gsts\Fy 23 24\GSTR3B_24ARFPK9125N2ZF_122023.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_012025.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_022025.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_032025.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_042024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_052024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_062024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_072024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_082024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_092024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_102024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_112024.pdf
+Annexures\gsts\FY 24-25\GSTR1_24ARFPK9125N2ZF_122024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_012025.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_022025.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_032025 (1).pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_042024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_052024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_062024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_072024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_082024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_092024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_102024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_112024.pdf
+Annexures\gsts\FY 24-25\GSTR3B_24ARFPK9125N2ZF_122024.pdf
+Annexures\gsts\FY 25-26\GSTR1_24ARFPK9125N2ZF_042025.pdf
+Annexures\gsts\FY 25-26\GSTR1_24ARFPK9125N2ZF_052025.pdf
+Annexures\gsts\FY 25-26\GSTR1_24ARFPK9125N2ZF_062025.pdf
+Annexures\gsts\FY 25-26\GSTR3B_24ARFPK9125N2ZF_042025.pdf
+Annexures\gsts\FY 25-26\GSTR3B_24ARFPK9125N2ZF_052025.pdf
+Annexures\gsts\Json\GSTR1_102026_24SQAPS6807R1ZQ.json
+Annexures\gsts\Json\GSTR1_102026_24SQAPS6807R1ZQ_v2.json
+Annexures\gsts\Json\GSTR1_24SQAPS6807R1ZQ_102026.json
+Annexures\itr\Sagar Kapadia - ITR - 2013-14.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2014-15.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2015-16.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2016-17.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2017-18.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2018-19.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2019-20.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2020-21.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2021-22.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2022-23.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2023-24.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2024-25.pdf
+Annexures\itr\Sagar Kapadia - ITR - 2025-26.pdf
 CIBIL\CIBIL Report - 07122026.pdf
 CIBIL\CIBIL Score - 14082025.pdf
 CIBIL\CIBIL Score - 18032026.pdf
-CIBIL\index.aux
-
-Complaint
 Complaint\Dispute Stance.docx
 Complaint\General_Note_Export_Bugs_And_Calculation_Ambiguity.docx
 Complaint\Nexus, Anomalies and Offences.docx
 Complaint\Occurrence Reporting and Financial Loss.docx
 Complaint\Quantification of Financial and Other Loss.docx
-
-Entities Accountable
+Conversation with Gemini\Comprehensive Forensic Fraud & Anomaly Analysis of Order Data --- ### __Executive Summary__ An in-depth programmatic analysis of the dataset (`orders_from - Google Gemini.pdf
 Entities Accountable\Note_01_Amazon_Marketplace_India_Criminal_Fraud.docx
 Entities Accountable\Note_02_Payment_Gateways_Amazon_Fraud.docx
 Entities Accountable\Note_03_Criminal_Fraud_by_Banks.docx
 Entities Accountable\Note_04_Four_Tier_Auditor_Accountability.docx
 Entities Accountable\Note_05_Software_Vendor_Liability.docx
 Entities Accountable\Note_06_AIS_TIS_32_Lakh_CC_Anomaly_FY_2023_24.docx
-
-Financial Statements
 Financial Statements\Receipt and Payment Statement.docx
-
-Notices
 Notices\HDFC_Lok_Adalat_Notice_OCR_English_Translation.docx
 Notices\notice_931289_Civil_Suit_Notice_Sagar_Rajen_Kapadia_10122026.pdf
-
-Queries
 Queries\AIS.docx
 Queries\AIS.pdf
-
-Responses
 Responses\Email Note Accompanying the Demand Notice.docx
 Responses\Formal Dispute and Demand for Records Since Inception.docx
 Responses\Formal Dispute and Demand for Records Since Inception.pdf
-
-RLK-RRK
 RLK-RRK\SBI_Savings_Chq_Payments_OCR.pdf
 RLK-RRK\SBI_Savings_Chq_Payments_OCR.xlsx
-
-Scans
 Scans\HDFC - Lok Adalat.jpg
 Scans\HDFC -Bataviya Associates.jpg
 Screenshots\Amazon Category wise Purchase.png
-
-Tabular Analysis
+Sql\basic-001.sql
+Sql\basic-forensics.sql
+Sql\create_table.sql
+Sql\create_table_anomalies.sql
+Sql\create_table_po_anomalies.sql
+Sql\sum_query.sql
+Sql\po_anomalies\create_table_po_anomalies.sql
+Sql\po_anomalies\create_views_po_anomalies_01_to_24.sql
+Sql\po_anomalies\po_anomaly_01_masked_non_visa_identifiers.sql
+Sql\po_anomalies\po_anomaly_02_payments_on_cancelled_orders.sql
+Sql\po_anomalies\po_anomaly_03_unauthorized_pay_by_invoice.sql
+Sql\po_anomalies\po_anomaly_04_questionable_installment_charges.sql
+Sql\po_anomalies\po_anomaly_05_exact_near_duplicates_conflicting_identifiers.sql
+Sql\po_anomalies\po_anomaly_07_multi_row_split_payments.sql
+Sql\po_anomalies\po_anomaly_08_pooled_shared_lump_sum_payments.sql
+Sql\po_anomalies\po_anomaly_09_closed_orders_zero_missing_payment.sql
+Sql\po_anomalies\po_anomaly_10_delayed_payment_settlement_paystation.sql
+Sql\po_anomalies\po_anomaly_11_unusually_high_order_quantity.sql
+Sql\po_anomalies\po_anomaly_12_repeated_purchases_repeat_asins.sql
+Sql\po_anomalies\po_anomaly_14_payment_exceeding_order_net_total_14a.sql
+Sql\po_anomalies\po_anomaly_14_payment_exceeding_order_net_total_14b.sql
+Sql\po_anomalies\po_anomaly_15_cancelled_orders-v2.sql
+Sql\po_anomalies\po_anomaly_16_orders_multiple_visa_identifiers.sql
+Sql\po_anomalies\po_anomaly_17_na_entries_payment_columns.sql
+Sql\po_anomalies\po_anomaly_20_mirrored_cancelled_split_payments.sql
+Sql\po_anomalies\po_anomaly_21_order_vs_summed_item_net_total.sql
+Sql\po_anomalies\po_anomaly_22_row_components_vs_net_total.sql
+Sql\po_anomalies\po_anomaly_23_full_order_total_repeated_per_row_payment.sql
+Sql\po_anomalies\po_anomaly_24_missing_gst_invoices_unreflected_tax.sql
+Sql\previous\anomalies\anomaly_01-canceled-orders.sql
+Sql\previous\anomalies\anomaly_02-unauthorized-pay-by-invoice.sql
+Sql\previous\anomalies\anomaly_03-questionable-installment-charges.sql
+Sql\previous\anomalies\anomaly_04-duplicate-rows-conflicting-identifiers.sql
+Sql\previous\anomalies\anomaly_05-double-dated-payments.sql
+Sql\previous\anomalies\anomaly_06-multirow-split-repeated-payments.sql
+Sql\previous\anomalies\anomaly_07-pooled-shared-lump-sum-payments.sql
+Sql\previous\anomalies\anomaly_08-closed-orders-zero-or-missing-payment-amounts.sql
+Sql\previous\anomalies\anomaly_09-duplicate-asin.sql
+Sql\previous\anomalies\anomaly_09-duplicate-order-ids-across-dates-or-totals.sql
+Sql\previous\anomalies\anomaly_10-unrecognized-items-gt-3000.sql
+Sql\previous\anomalies\anomaly_11-high-order-quantity-gt-1.sql
+Sql\previous\anomalies\anomaly_12-repeat-asins-across-orders.sql
+Sql\previous\anomalies\anomaly_13-instrument-opacity-non-visa.sql
+Sql\previous\anomalies\anomaly_14-payment-exceeding-order-net-total.sql
+Sql\previous\anomalies\anomaly_15-multi-visa-orders.sql
+Sql\previous\anomalies\anomaly_16-closed-visa-unverified-overbilling.sql
+Sql\previous\anomalies\anomaly_17-cancelled-orders-two-bucket-exposure.sql
+Sql\previous\anomalies\anomaly_18-orders-multiple-visa-identifiers.sql
+Sql\previous\anomalies\anomaly_19-na-entries-payment-columns.sql
+Sql\previous\anomalies\anomaly_20-mirrored-cancelled-orders-split-payments.sql
+Sql\previous\anomalies\anomaly_21-order-net-total-vs-summed-item-net-total.sql
+Sql\previous\anomalies\anomaly_22-row-components-not-adding-up-to-net-total.sql
+Sql\previous\anomalies\anomaly_23-debits-matching-displayed-figures.sql
+Sql\previous\anomalies\anomaly_24-missing-gst-invoices-unreflected-tax.sql
+Sql\previous\anomalies-set-II\anomaly_00-masked-non-visa-identifiers.sql
+Sql\previous\anomalies-set-II\anomaly_01-payments-on-cancelled-orders.sql
+Sql\previous\anomalies-set-II\anomaly_02-unauthorized-pay-by-invoice.sql
+Sql\previous\anomalies-set-II\anomaly_03-questionable-installment-charges.sql
+Sql\previous\anomalies-set-II\anomaly_04-exact-near-duplicates-conflicting-identifiers.sql
+Sql\previous\anomalies-set-II\anomaly_05-double-dated-payment-entries.sql
+Sql\previous\anomalies-set-II\anomaly_06-multirow-split-repeated-payments.sql
+Sql\previous\anomalies-set-II\anomaly_07-pooled-shared-lump-sum-payments.sql
+Sql\previous\anomalies-set-II\anomaly_08-closed-orders-zero-missing-payments.sql
+Sql\previous\anomalies-set-II\anomaly_09-delayed-paystation-settlement.sql
+Sql\previous\anomalies-set-II\anomaly_10-unrecognized-items-title-audit.sql
+Sql\previous\anomalies-set-II\anomaly_11-unusually-high-order-quantity.sql
+Sql\previous\anomalies-set-II\anomaly_12-repeated-purchases-repeat-asins.sql
+Sql\previous\anomalies-set-II\anomaly_13-instrument-opacity-non-visa-orders.sql
+Sql\previous\anomalies-set-II\anomaly_14-payment-exceeding-order-net-total.sql
+Sql\previous\anomalies-set-II\anomaly_15-blank-order-id-high-value-and-multi-card-31.sql
+Sql\previous\anomalies-set-II\anomaly_16-closed-visa-unverified-overbilling.sql
+Sql\raw\import-raw-part-1.sql
+Sql\raw\import-raw-part-2.sql
+Sql\raw\import-raw-part-3.sql
+Sql\raw\import-raw-part-4.sql
+Sql\statements\anomaly-01-data.csv
+Sql\statements\anomaly-01-sum.sql
+Sql\statements\anomaly-01.sql
+Sql\statements\anomaly-02-data.csv
+Sql\statements\anomaly-02.sql
+Sql\statements\anomaly-03-data.csv
+Sql\statements\anomaly-03.sql
+Sql\statements\anomaly-04-data.csv
+Sql\statements\anomaly-04.sql
+Sql\statements\anomaly-05-data.csv
+Sql\statements\anomaly-05.sql
+Sql\statements\anomaly-06.sql
+Sql\statements\anomaly-07-data.csv
+Sql\statements\anomaly-07.sql
+Sql\statements\anomaly-08-data.csv
+Sql\statements\anomaly-08.sql
+Sql\statements\anomaly-11-High Quantity.sql
+Sql\statements\anomaly-11-high-quantity-data.csv
+Sql\statements\anomaly-12-repeat-asins-data.csv
+Sql\statements\anomaly-12-repeat-asins.sql
+Sql\statements\anomaly-13.sql
+Sql\statements\anomaly-14-data.csv
+Sql\statements\anomaly-14.sql
+Sql\statements\anomaly-16-data.csv
+Sql\statements\anomaly-16.sql
+Sql\statements\anomaly-17-data.csv
+Sql\statements\anomaly-17.sql
+Sql\statements\anomaly-18-data.csv
+Sql\statements\anomaly-18.sql
+Sql\statements\anomaly-20-data.csv
+Sql\statements\anomaly-20.sql
+Sql\statements\anomaly-21-data.csv
+Sql\statements\anomaly-21.sql
+Sql\statements\anomaly-22-data.csv
+Sql\statements\anomaly-22.sql
+Sql\statements\anomaly-23-data.csv
+Sql\statements\anomaly-23.sql
+Sql\statements\anomaly-24-data.csv
 Tabular Analysis\Annual Split.docx
 Tabular Analysis\Formal Summary Table.docx
 Tabular Analysis\Full Comparison Across All Four Statements.docx
@@ -78,13 +664,25 @@ Tabular Analysis\Income Tax Information.docx
 Tabular Analysis\Payment Method Breakdown across Payment Type.docx
 Tabular Analysis\Statement-Wise Debits.docx
 Tabular Analysis\Years x Payment Methods Matrix.docx
-
-
-The Fraud Mechanism
-The Fraud Mechanism\Observable Statement Anomalies, Fraud Vectors, and Audit-Bypass Mechanism.docx
-The Fraud Mechanism\Five-Party Nexus Attribution Matrix Across All 24 Amazon Business Statement Anomalies.docx
 The Fraud Mechanism\Big_Picture_Forensic_Architecture_FY21_25-v4.docx
 The Fraud Mechanism\Final_Complaint_Application_Amazon_Fraud-v7.docx
+The Fraud Mechanism\Five-Party Nexus Attribution Matrix Across All 24 Amazon Business Statement Anomalies.docx
 The Fraud Mechanism\How do Payment Methods Work.docx
-
-
+The Fraud Mechanism\Observable Statement Anomalies, Fraud Vectors, and Audit-Bypass Mechanism.docx
+To Do\Application for registration of First Information Report - Copy.docx
+To Do\Coherent Forensic Narrative for Police.docx
+To Do\General_Note_Export_Bugs_And_Calculation_Ambiguity.docx
+To Do\Note_5_Software_Vendors_Selling_To_Amazon.docx
+To Do\To do 11122026.txt
+To Do\collusion\Collusion with Banks.docx
+To Do\collusion\Collusion with Banks.pdf
+To Do\collusion\Formal Analysis of Auditor Collusion Globally.docx
+To Do\collusion\Formal Analysis of Auditor Collusion Globally.pdf
+To Do\collusion\Formal Analysis of Auditor Collusion in India -  CBI.docx
+To Do\collusion\Formal Analysis of Auditor Collusion in India -  CBI.pdf
+To Do\collusion\Formal Analysis of Auditor Collusion in India.docx
+To Do\collusion\Formal Analysis of Auditor Collusion in India.pdf
+To Do\mechanisms\Bypassing Automated Audit Verification.pdf
+To Do\mechanisms\Fraud Vectors and Mechanisms used by Amazon India.pdf
+To Do\mechanisms\How Online Vendors Remain Undetected by Customers.pdf
+To Do\mechanisms\Mapping of Fraud Vectors to Bypassing Tactics.pdf
